@@ -16,7 +16,6 @@ Je construis des applications web de bout en bout, de l'interface React à l'API
 | 🏴‍☠️ **[Gaming Hub](https://github.com/timgmds/gaming-hub)** | Plateforme de 7 jeux web (échecs, poker, puissance 4…) avec parties en ligne classées ELO. Moteurs d'échecs et de poker côté serveur, protection CSRF, anti-bruteforce. | PHP 8.3 · MariaDB · JavaScript · Docker |
 | 🧪 **[Le Labo Quotidien](https://github.com/timgmds/labo-quotidien)** | Site qui teste chaque jour une idée de micro-projet, avec back-office. App Router, composants typés, accessibilité, validation Zod. | Next.js · React · TypeScript · Tailwind · SQLite |
 | 🧭 **Chasse au trésor** *(SAÉ 5.01, équipe de 5, GitLab de l'IUT)* | Application installable de chasse au trésor : énigmes par QR code et GPS, classements. J'ai travaillé sur le front et sur l'API. | React · TypeScript · Symfony · API Platform · PostgreSQL |
-| 🧠 **[Bimind](https://github.com/timgmds/bimind)** | Outil en ligne de commande qui fait travailler Claude et Gemini ensemble sur du code : relecture croisée, audit, décisions à deux avis. | Node.js |
 
 ### Ce que j'utilise
 

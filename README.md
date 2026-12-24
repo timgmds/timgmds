@@ -3,7 +3,6 @@
 Étudiant en **3e année de BUT Informatique** à l'IUT de Reims-Châlons-Charleville (parcours Réalisation d'applications).
 Je construis des applications web de bout en bout, de l'interface React à l'API Symfony, et je fais des jeux sur mon temps libre.
 
-🔎 **Je recherche un stage en développement web.**
 🌐 Portfolio : **[timgmds.github.io](https://timgmds.github.io)**
 
 ---
